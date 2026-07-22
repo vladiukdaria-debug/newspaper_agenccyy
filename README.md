@@ -281,3 +281,13 @@ The project demonstrates the following Django concepts:
 ## Author
 
 vladiukdaria-debug
+
+## Demo
+
+Deployed project:
+https://newspaper-agenccyy.onrender.com/
+
+Test user:
+- Username: reviewer
+- Password: Reviewer2026!
+- 
